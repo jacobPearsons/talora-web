@@ -1,0 +1,3257 @@
+{
+  "components": {
+    "client": 92,
+    "client_files": [
+      "src/app/(site)/community/events/[slug]/page.tsx",
+      "src/app/(site)/community/events/page.tsx",
+      "src/app/(site)/community/forum/page.tsx",
+      "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "src/app/(site)/community/members/[id]/page.tsx",
+      "src/app/(site)/community/members/page.tsx",
+      "src/app/(site)/community/mentorship/page.tsx",
+      "src/app/(site)/community/sponsorships/page.tsx",
+      "src/app/(site)/employer-portal/analytics/page.tsx",
+      "src/app/(site)/employer-portal/candidates/page.tsx",
+      "src/app/(site)/error.tsx",
+      "src/app/(site)/jobs/error.tsx",
+      "src/app/admin/analytics/page.tsx",
+      "src/app/admin/applications/page.tsx",
+      "src/app/admin/articles/page.tsx",
+      "src/app/admin/audit/page.tsx",
+      "src/app/admin/community/moderation/page.tsx",
+      "src/app/admin/employers/[id]/page.tsx",
+      "src/app/admin/employers/page.tsx",
+      "src/app/admin/inquiries/page.tsx",
+      "src/app/admin/jobs/[id]/edit/page.tsx",
+      "src/app/admin/jobs/new/page.tsx",
+      "src/app/admin/jobs/page.tsx",
+      "src/app/admin/page.tsx",
+      "src/app/admin/users/page.tsx",
+      "src/app/dashboard/alerts/page.tsx",
+      "src/app/dashboard/applications/page.tsx",
+      "src/app/dashboard/mentorship/page.tsx",
+      "src/app/dashboard/page.tsx",
+      "src/app/dashboard/profile/page.tsx",
+      "src/app/dashboard/profile/resume/page.tsx",
+      "src/app/dashboard/saved-jobs/page.tsx",
+      "src/app/error.tsx",
+      "src/app/global-error.tsx",
+      "src/components/admin/AdminCandidateDrawer.tsx",
+      "src/components/admin/AdminPriorityQueue.tsx",
+      "src/components/admin/AdminShell.tsx",
+      "src/components/admin/AuditExportButton.tsx",
+      "src/components/admin/ConvertToEmployerModal.tsx",
+      "src/components/admin/DeclineEmployerModal.tsx",
+      "src/components/admin/EmployerFormModal.tsx",
+      "src/components/admin/InquiryDetailDrawer.tsx",
+      "src/components/admin/JobComposerForm.tsx",
+      "src/components/admin/JobComposerPreview.tsx",
+      "src/components/admin/StaffNotesList.tsx",
+      "src/components/admin/UserRoleModal.tsx",
+      "src/components/admin/VerificationChecklist.tsx",
+      "src/components/auth/ForgotPasswordForm.tsx",
+      "src/components/auth/LoginForm.tsx",
+      "src/components/auth/ResetPasswordForm.tsx",
+      "src/components/auth/SignupForm.tsx",
+      "src/components/blog/ArticleShareButtons.tsx",
+      "src/components/blog/BlogExplorer.tsx",
+      "src/components/brand/WatermarkOverlay.tsx",
+      "src/components/community/CommunityGate.tsx",
+      "src/components/community/CommunityHeader.tsx",
+      "src/components/community/CommunityNav.tsx",
+      "src/components/community/CreateEventModal.tsx",
+      "src/components/community/CreateThreadModal.tsx",
+      "src/components/community/EventCalendarView.tsx",
+      "src/components/community/MentorshipRequestModal.tsx",
+      "src/components/community/ReportContentModal.tsx",
+      "src/components/community/SponsorshipInquiryDrawer.tsx",
+      "src/components/community/ThreadQuoteReply.tsx",
+      "src/components/contact/ContactForm.tsx",
+      "src/components/dashboard/ProfileCompletenessCard.tsx",
+      "src/components/dashboard/PushNotificationToggle.tsx",
+      "src/components/dashboard/QuickApplyModal.tsx",
+      "src/components/employers/CandidateDetailDrawer.tsx",
+      "src/components/employers/CandidateScorecardDrawer.tsx",
+      "src/components/employers/EmployerInquiryForm.tsx",
+      "src/components/employers/KanbanCandidateBoard.tsx",
+      "src/components/employers/ScheduleInterviewModal.tsx",
+      "src/components/jobs/ApplyForm.tsx",
+      "src/components/jobs/JobFilters.tsx",
+      "src/components/jobs/SaveJobButton.tsx",
+      "src/components/layout/DashboardShell.tsx",
+      "src/components/layout/SiteHeader.tsx",
+      "src/components/notifications/NotificationBell.tsx",
+      "src/components/portfolio/PortfolioSection.tsx",
+      "src/components/portfolio/ProjectGalleryEditor.tsx",
+      "src/components/ui/Button.tsx",
+      "src/components/ui/Dialog.tsx",
+      "src/components/ui/Drawer.tsx",
+      "src/components/ui/Reveal.tsx",
+      "src/components/ui/SafeImage.tsx",
+      "src/components/ui/ThemeToggle.tsx",
+      "src/lib/auth-provider.tsx",
+      "src/lib/notifications-provider.tsx",
+      "src/lib/query-provider.tsx",
+      "src/lib/theme-provider.tsx",
+      "src/lib/toast-provider.tsx"
+    ],
+    "client_ratio": 0.57,
+    "server": 70
+  },
+  "contrast": [],
+  "css": {
+    "contrast_more_media": true,
+    "custom_variant_dark": true,
+    "data_theme_dark": true,
+    "files": [
+      "src/app/globals.css"
+    ],
+    "reduced_motion_media": true,
+    "theme_inline": true
+  },
+  "findings": [
+    {
+      "file": "src/app/(site)/community/events/[slug]/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/community/events/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/community/forum/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/community/members/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/community/sponsorships/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/analytics/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/applications/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/applications/page.tsx",
+      "fix": "Use <button type=\"button\"> or <Link>/<a href>.",
+      "line": 424,
+      "message": "<div> has onClick.",
+      "rule": "2.1.1-native-interactive",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/articles/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/audit/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/community/moderation/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/employers/[id]/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/employers/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/inquiries/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/jobs/[id]/edit/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/jobs/new/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/jobs/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/admin/users/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/dashboard/alerts/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/dashboard/applications/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/dashboard/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/dashboard/profile/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/dashboard/profile/resume/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/dashboard/saved-jobs/page.tsx",
+      "fix": "Keep pages/layouts as Server Components; move interactive parts into small leaf client components.",
+      "line": 1,
+      "message": "Route page is a Client Component.",
+      "rule": "rsc-route-client",
+      "severity": "error"
+    },
+    {
+      "file": "src/components/community/SponsorshipInquiryDrawer.tsx",
+      "fix": "Use <button type=\"button\"> or <Link>/<a href>.",
+      "line": 90,
+      "message": "<div> has onClick.",
+      "rule": "2.1.1-native-interactive",
+      "severity": "error"
+    },
+    {
+      "file": "src/components/dashboard/QuickApplyModal.tsx",
+      "fix": "Use <button type=\"button\"> or <Link>/<a href>.",
+      "line": 69,
+      "message": "<div> has onClick.",
+      "rule": "2.1.1-native-interactive",
+      "severity": "error"
+    },
+    {
+      "file": "src/components/employers/CandidateScorecardDrawer.tsx",
+      "fix": "Use <button type=\"button\"> or <Link>/<a href>.",
+      "line": 51,
+      "message": "<div> has onClick.",
+      "rule": "2.1.1-native-interactive",
+      "severity": "error"
+    },
+    {
+      "file": "src/components/employers/ScheduleInterviewModal.tsx",
+      "fix": "Use <button type=\"button\"> or <Link>/<a href>.",
+      "line": 95,
+      "message": "<div> has onClick.",
+      "rule": "2.1.1-native-interactive",
+      "severity": "error"
+    },
+    {
+      "file": "src/app/(site)/blog/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "24 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/events/[slug]/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "30 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/events/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "33 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/forum/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "31 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "32 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/layout.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "29 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "31 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/members/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "31 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "32 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/community/sponsorships/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "28 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/contact/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "26 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Keep exactly one <h1> per route.",
+      "line": 1,
+      "message": "3 <h1> elements in one route.",
+      "rule": "2.1.3-h1",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "30 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Keep exactly one <h1> per route.",
+      "line": 1,
+      "message": "3 <h1> elements in one route.",
+      "rule": "2.1.3-h1",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "36 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/employers/contact/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "26 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/jobs/[slug]/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "30 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(site)/layout.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "17 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/analytics/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "27 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/applications/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "33 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/articles/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "30 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/audit/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "28 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/community/moderation/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "30 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/employers/[id]/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "34 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/employers/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "32 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/inquiries/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "34 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/jobs/[id]/edit/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "32 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/jobs/new/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "32 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/jobs/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "30 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/layout.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "29 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "29 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/admin/users/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "31 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/alerts/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "26 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/applications/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "28 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/layout.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "31 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "29 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "32 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/profile/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "36 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/profile/resume/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "29 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/dashboard/saved-jobs/page.tsx",
+      "fix": "Push \"use client\" down to leaf components and pass server-rendered children as props.",
+      "line": 1,
+      "message": "30 files ship to the client below this route.",
+      "rule": "rsc-large-client-subtree",
+      "severity": "warn"
+    },
+    {
+      "file": "src/app/(auth)/forgot-password/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(auth)/login/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(auth)/reset-password/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(auth)/signup/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/blog/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 91,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/blog/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 203,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/blog/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 64,
+      "message": "<EmptyState> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/blog/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 69,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 124,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 155,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 232,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 261,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 56,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 70,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 93,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/events/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 109,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 176,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 130,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 160,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 207,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 315,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 374,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/forum/thread/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 141,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 244,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 285,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 296,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 307,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 386,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 462,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/[id]/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 473,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/members/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 268,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 276,
+      "message": "<ChevronDown> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 384,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 409,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 485,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 590,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 601,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 612,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 629,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 652,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/sponsorships/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/sponsorships/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 217,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/sponsorships/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 285,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/community/sponsorships/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 341,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 48,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 73,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 119,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 134,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 137,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 151,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 187,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 193,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 293,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 304,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 401,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employer-portal/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employers/contact/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 20,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employers/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 174,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employers/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 283,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employers/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 329,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/employers/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 368,
+      "message": "<details> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/jobs/error.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 27,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 270,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 347,
+      "message": "<h3> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 500,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 506,
+      "message": "<span> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 509,
+      "message": "<h3> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/privacy/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 56,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/talent/[username]/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/talent/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/(site)/terms/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 56,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/analytics/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 52,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/analytics/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 99,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 153,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 288,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 424,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 471,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/articles/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 108,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/audit/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 112,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/audit/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 210,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/community/moderation/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 71,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/community/moderation/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 85,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/community/moderation/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 191,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/community/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/employers/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 108,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/employers/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 208,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/inquiries/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 95,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/inquiries/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 223,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/jobs/[id]/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/jobs/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 163,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/jobs/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 269,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 310,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/users/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 98,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/admin/users/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 185,
+      "message": "<tr> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/alerts/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/applications/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 128,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 164,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 229,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/applications/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 249,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 174,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 194,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 214,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 262,
+      "message": "<EmptyState> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 267,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 307,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 397,
+      "message": "<EmptyState> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/mentorship/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 402,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 240,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 246,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 266,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/profile/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/profile/resume/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 60,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/profile/resume/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 78,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/saved-jobs/page.tsx",
+      "fix": "Confirm the route has exactly one <h1>.",
+      "line": 1,
+      "message": "No <h1> in this page file (may live in an imported component).",
+      "rule": "2.1.3-h1",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/saved-jobs/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 93,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/saved-jobs/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 169,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/dashboard/saved-jobs/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 216,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/app/offline/page.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 21,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/AdminCandidateDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 112,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/AdminShell.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 226,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/InquiryDetailDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 279,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/JobComposerForm.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 240,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/JobComposerForm.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 254,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/JobComposerForm.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 586,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/JobComposerForm.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 603,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/JobComposerPreview.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 122,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/JobComposerPreview.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 135,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/JobComposerPreview.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 153,
+      "message": "<Card> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/StatCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 21,
+      "message": "<Card> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/UserRoleModal.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 131,
+      "message": "<label> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/VerificationChecklist.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 276,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/admin/VerificationChecklist.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 382,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/analytics/MetricCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 16,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/blog/BlogExplorer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 99,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/blog/BlogExplorer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 123,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/blog/BlogExplorer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 168,
+      "message": "<Image> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/blog/BlogExplorer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 192,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/CommunityNav.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 32,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/EventCalendarView.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 127,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/EventCalendarView.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 135,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/EventCalendarView.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 169,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/EventCalendarView.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 198,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/EventCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 99,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/MemberCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 99,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/MemberCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 110,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/MemberCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 121,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/MemberCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 133,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/SponsorshipInquiryDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 90,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/SponsorshipInquiryDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 117,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/SponsorshipInquiryDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 228,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/community/ThreadQuoteReply.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 39,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/contact/ContactForm.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 145,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/dashboard/ApplicationStageTimeline.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 80,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/dashboard/ProfileCompletenessCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 159,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/dashboard/PushNotificationToggle.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 100,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/dashboard/PushNotificationToggle.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 111,
+      "message": "<span> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/employers/CandidateDetailDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 153,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/employers/CandidateScorecardDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 51,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/employers/CandidateScorecardDrawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 215,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/employers/KanbanCandidateBoard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 105,
+      "message": "<span> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/employers/ScheduleInterviewModal.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 95,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/employers/ScheduleInterviewModal.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 214,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/jobs/ApplyForm.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 385,
+      "message": "<fieldset> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/jobs/JobCard.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 78,
+      "message": "<h3> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/jobs/JobCardSkeleton.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 3,
+      "message": "<div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/jobs/JobFilters.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 344,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/layout/DashboardShell.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 134,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/layout/SiteHeader.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 87,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/layout/SiteHeader.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 108,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/layout/SiteHeader.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 118,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/layout/SiteHeader.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 141,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/layout/SiteHeader.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 156,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/notifications/NotificationBell.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 47,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/portfolio/PortfolioSection.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 212,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/portfolio/PortfolioSection.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 256,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/portfolio/ProjectGalleryEditor.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 521,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/talent/TalentProfileView.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 78,
+      "message": "<a> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/talent/TalentProfileView.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 118,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Breadcrumbs.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 45,
+      "message": "<Link> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Button.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 47,
+      "message": "<motion.button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Button.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 57,
+      "message": "<Loader2> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Dialog.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 49,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Dialog.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 61,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Dialog.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 90,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Drawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 44,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Drawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 56,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Drawer.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 85,
+      "message": "<button> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Reveal.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 49,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Reveal.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 84,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    },
+    {
+      "file": "src/components/ui/Reveal.tsx",
+      "fix": "Add motion-reduce:transform-none motion-reduce:transition-none.",
+      "line": 115,
+      "message": "<motion.div> animates without a motion-reduce: variant.",
+      "rule": "2.2.4-motion-reduce",
+      "severity": "info"
+    }
+  ],
+  "root": "/home/jacobp/Desktop/Projecs/talora/web",
+  "routes": [
+    {
+      "client_files": [
+        "src/components/auth/AuthFormShell.tsx",
+        "src/components/auth/ForgotPasswordForm.tsx",
+        "src/components/auth/form-utils.ts",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Input.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/styles.ts",
+        "src/features/auth/api.ts"
+      ],
+      "client_reach": 12,
+      "is_client": false,
+      "route_file": "src/app/(auth)/forgot-password/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/ThemeToggle.tsx",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 2,
+      "is_client": false,
+      "route_file": "src/app/(auth)/layout.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/auth/AuthFormShell.tsx",
+        "src/components/auth/LoginForm.tsx",
+        "src/components/auth/form-utils.ts",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Input.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/styles.ts",
+        "src/features/auth/api.ts"
+      ],
+      "client_reach": 14,
+      "is_client": false,
+      "route_file": "src/app/(auth)/login/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/auth/AuthFormShell.tsx",
+        "src/components/auth/ResetPasswordForm.tsx",
+        "src/components/auth/form-utils.ts",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Input.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/styles.ts",
+        "src/features/auth/api.ts"
+      ],
+      "client_reach": 12,
+      "is_client": false,
+      "route_file": "src/app/(auth)/reset-password/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/auth/AuthFormShell.tsx",
+        "src/components/auth/SignupForm.tsx",
+        "src/components/auth/form-utils.ts",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Input.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/styles.ts",
+        "src/features/auth/api.ts"
+      ],
+      "client_reach": 14,
+      "is_client": false,
+      "route_file": "src/app/(auth)/signup/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/(site)/about/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/blog/ArticleShareButtons.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts"
+      ],
+      "client_reach": 11,
+      "is_client": false,
+      "route_file": "src/app/(site)/blog/[slug]/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/blog/BlogExplorer.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 24,
+      "is_client": false,
+      "route_file": "src/app/(site)/blog/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/events/[slug]/page.tsx",
+        "src/components/community/EventCard.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 30,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/events/[slug]/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/events/page.tsx",
+        "src/components/community/CreateEventModal.tsx",
+        "src/components/community/EventCalendarView.tsx",
+        "src/components/community/EventCard.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx"
+      ],
+      "client_reach": 33,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/events/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/forum/page.tsx",
+        "src/components/community/CreateThreadModal.tsx",
+        "src/components/community/ThreadCard.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 31,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/forum/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+        "src/components/community/ReportContentModal.tsx",
+        "src/components/community/ThreadCard.tsx",
+        "src/components/community/ThreadQuoteReply.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx"
+      ],
+      "client_reach": 32,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/forum/thread/[slug]/page.tsx"
+    },
+    {
+      "client_files": [],
+      "client_reach": 0,
+      "is_client": false,
+      "route_file": "src/app/(site)/community/forum/thread/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/community/CommunityGate.tsx",
+        "src/components/community/CommunityHeader.tsx",
+        "src/components/community/CommunityNav.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 29,
+      "is_client": false,
+      "route_file": "src/app/(site)/community/layout.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/members/[id]/page.tsx",
+        "src/components/community/MentorshipRequestModal.tsx",
+        "src/components/community/SocialIcons.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 31,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/members/[id]/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/members/page.tsx",
+        "src/components/community/MemberCard.tsx",
+        "src/components/community/SocialIcons.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 31,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/members/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/mentorship/page.tsx",
+        "src/brand/index.ts",
+        "src/components/community/MentorshipRequestModal.tsx",
+        "src/components/community/SocialIcons.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx"
+      ],
+      "client_reach": 32,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/mentorship/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/(site)/community/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/community/sponsorships/page.tsx",
+        "src/brand/index.ts",
+        "src/components/community/SponsorshipInquiryDrawer.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 28,
+      "is_client": true,
+      "route_file": "src/app/(site)/community/sponsorships/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/contact/ContactForm.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 26,
+      "is_client": false,
+      "route_file": "src/app/(site)/contact/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/employer-portal/analytics/page.tsx",
+        "src/components/analytics/FunnelChart.tsx",
+        "src/components/analytics/MetricCard.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 30,
+      "is_client": true,
+      "route_file": "src/app/(site)/employer-portal/analytics/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/(site)/employer-portal/candidates/page.tsx",
+        "src/components/employers/CandidateDetailDrawer.tsx",
+        "src/components/employers/CandidateKanbanBoard.tsx",
+        "src/components/employers/CandidateScorecardDrawer.tsx",
+        "src/components/employers/CandidateStatusBadge.tsx",
+        "src/components/employers/KanbanCandidateBoard.tsx",
+        "src/components/employers/ScheduleInterviewModal.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx"
+      ],
+      "client_reach": 36,
+      "is_client": true,
+      "route_file": "src/app/(site)/employer-portal/candidates/page.tsx"
+    },
+    {
+      "client_files": [],
+      "client_reach": 0,
+      "is_client": false,
+      "route_file": "src/app/(site)/employer-portal/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/employers/EmployerInquiryForm.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 26,
+      "is_client": false,
+      "route_file": "src/app/(site)/employers/contact/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/(site)/employers/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/jobs/ApplyForm.tsx",
+        "src/components/jobs/SaveJobButton.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 30,
+      "is_client": false,
+      "route_file": "src/app/(site)/jobs/[slug]/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/jobs/JobFilters.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Input.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts"
+      ],
+      "client_reach": 15,
+      "is_client": false,
+      "route_file": "src/app/(site)/jobs/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/brand/TaloraLogo.tsx",
+        "src/components/brand/TaloraMark.tsx",
+        "src/components/brand/WatermarkOverlay.tsx",
+        "src/components/layout/SiteHeader.tsx",
+        "src/components/notifications/NotificationBell.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/features/auth/api.ts"
+      ],
+      "client_reach": 17,
+      "is_client": false,
+      "route_file": "src/app/(site)/layout.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/(site)/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/(site)/privacy/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/(site)/talent/[username]/page.tsx"
+    },
+    {
+      "client_files": [],
+      "client_reach": 0,
+      "is_client": false,
+      "route_file": "src/app/(site)/talent/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/(site)/terms/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/analytics/page.tsx",
+        "src/components/analytics/MetricCard.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 27,
+      "is_client": true,
+      "route_file": "src/app/admin/analytics/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/applications/page.tsx",
+        "src/components/admin/AdminCandidateDrawer.tsx",
+        "src/components/admin/StaffNotesList.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 33,
+      "is_client": true,
+      "route_file": "src/app/admin/applications/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/articles/page.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 30,
+      "is_client": true,
+      "route_file": "src/app/admin/articles/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/audit/page.tsx",
+        "src/components/admin/AuditExportButton.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 28,
+      "is_client": true,
+      "route_file": "src/app/admin/audit/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/community/moderation/page.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 30,
+      "is_client": true,
+      "route_file": "src/app/admin/community/moderation/page.tsx"
+    },
+    {
+      "client_files": [],
+      "client_reach": 0,
+      "is_client": false,
+      "route_file": "src/app/admin/community/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/employers/[id]/page.tsx",
+        "src/components/admin/DeclineEmployerModal.tsx",
+        "src/components/admin/EmployerFormModal.tsx",
+        "src/components/admin/VerificationChecklist.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx"
+      ],
+      "client_reach": 34,
+      "is_client": true,
+      "route_file": "src/app/admin/employers/[id]/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/employers/page.tsx",
+        "src/components/admin/EmployerFormModal.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 32,
+      "is_client": true,
+      "route_file": "src/app/admin/employers/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/inquiries/page.tsx",
+        "src/components/admin/ConvertToEmployerModal.tsx",
+        "src/components/admin/InquiryDetailDrawer.tsx",
+        "src/components/admin/InquiryStatusBadge.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx"
+      ],
+      "client_reach": 34,
+      "is_client": true,
+      "route_file": "src/app/admin/inquiries/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/jobs/[id]/edit/page.tsx",
+        "src/components/admin/JobComposerForm.tsx",
+        "src/components/admin/JobComposerPreview.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 32,
+      "is_client": true,
+      "route_file": "src/app/admin/jobs/[id]/edit/page.tsx"
+    },
+    {
+      "client_files": [],
+      "client_reach": 0,
+      "is_client": false,
+      "route_file": "src/app/admin/jobs/[id]/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/jobs/new/page.tsx",
+        "src/components/admin/JobComposerForm.tsx",
+        "src/components/admin/JobComposerPreview.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 32,
+      "is_client": true,
+      "route_file": "src/app/admin/jobs/new/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/jobs/page.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 30,
+      "is_client": true,
+      "route_file": "src/app/admin/jobs/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/admin/AdminShell.tsx",
+        "src/components/brand/TaloraMark.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 29,
+      "is_client": false,
+      "route_file": "src/app/admin/layout.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/page.tsx",
+        "src/components/admin/AdminPriorityQueue.tsx",
+        "src/components/admin/StatCard.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 29,
+      "is_client": true,
+      "route_file": "src/app/admin/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/admin/users/page.tsx",
+        "src/components/admin/UserRoleModal.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 31,
+      "is_client": true,
+      "route_file": "src/app/admin/users/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/dashboard/alerts/page.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 26,
+      "is_client": true,
+      "route_file": "src/app/dashboard/alerts/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/dashboard/applications/page.tsx",
+        "src/components/dashboard/ApplicationStageTimeline.tsx",
+        "src/components/dashboard/ApplicationStatusBadge.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 28,
+      "is_client": true,
+      "route_file": "src/app/dashboard/applications/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/layout/DashboardShell.tsx",
+        "src/components/notifications/NotificationBell.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 31,
+      "is_client": false,
+      "route_file": "src/app/dashboard/layout.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/dashboard/mentorship/page.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 29,
+      "is_client": true,
+      "route_file": "src/app/dashboard/mentorship/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/dashboard/page.tsx",
+        "src/components/dashboard/ApplicationStatusBadge.tsx",
+        "src/components/dashboard/ProfileCompletenessCard.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx"
+      ],
+      "client_reach": 32,
+      "is_client": true,
+      "route_file": "src/app/dashboard/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/dashboard/profile/page.tsx",
+        "src/components/dashboard/ProfileCompletenessCard.tsx",
+        "src/components/dashboard/PushNotificationToggle.tsx",
+        "src/components/portfolio/PortfolioSection.tsx",
+        "src/components/portfolio/ProjectGalleryEditor.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx"
+      ],
+      "client_reach": 36,
+      "is_client": true,
+      "route_file": "src/app/dashboard/profile/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/dashboard/profile/resume/page.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/EmptyState.tsx"
+      ],
+      "client_reach": 29,
+      "is_client": true,
+      "route_file": "src/app/dashboard/profile/resume/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/app/dashboard/saved-jobs/page.tsx",
+        "src/components/dashboard/QuickApplyModal.tsx",
+        "src/components/ui/Alert.tsx",
+        "src/components/ui/Badge.tsx",
+        "src/components/ui/Breadcrumbs.tsx",
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Card.tsx",
+        "src/components/ui/Container.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx"
+      ],
+      "client_reach": 30,
+      "is_client": true,
+      "route_file": "src/app/dashboard/saved-jobs/page.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/styles.ts",
+        "src/features/auth/api.ts",
+        "src/features/notifications/api.ts",
+        "src/lib/api/client.ts",
+        "src/lib/api/types.ts",
+        "src/lib/auth-provider.tsx",
+        "src/lib/notifications-provider.tsx",
+        "src/lib/query-provider.tsx",
+        "src/lib/theme-provider.tsx",
+        "src/lib/toast-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/layout.tsx"
+    },
+    {
+      "client_files": [
+        "src/components/ui/Button.tsx",
+        "src/components/ui/Dialog.tsx",
+        "src/components/ui/Drawer.tsx",
+        "src/components/ui/Reveal.tsx",
+        "src/components/ui/SafeImage.tsx",
+        "src/components/ui/ThemeToggle.tsx",
+        "src/components/ui/styles.ts",
+        "src/components/ui/use-focus-trap.ts",
+        "src/lib/images.ts",
+        "src/lib/theme-provider.tsx"
+      ],
+      "client_reach": 10,
+      "is_client": false,
+      "route_file": "src/app/offline/page.tsx"
+    }
+  ],
+  "summary": {
+    "error": 35,
+    "info": 198,
+    "warn": 40
+  },
+  "tokens": {
+    "dark": {
+      "--color-hairline": "#7e776d",
+      "--talora-hairline": "#7e776d"
+    },
+    "light": {
+      "--color-hairline": "#8c8478",
+      "--talora-hairline": "#8c8478"
+    }
+  },
+  "unparsed_tokens": []
+}

@@ -1,0 +1,818 @@
+{
+  "stack": {
+    "framework": "Next.js 16.4.6",
+    "mode": "App Router, RSC default"
+  },
+  "entrypoints": {
+    "tokens": "src/app/globals.css",
+    "appDir": "src/app"
+  },
+  "routes": [
+    {
+      "route": "/",
+      "pageFile": "src/app/(site)/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/page.tsx:598"
+      ]
+    },
+    {
+      "route": "/about",
+      "pageFile": "src/app/(site)/about/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/about/page.tsx:109"
+      ]
+    },
+    {
+      "route": "/admin",
+      "pageFile": "src/app/admin/page.tsx",
+      "clientLeaves": [
+        "AdminPriorityQueue"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/AdminPriorityQueue.tsx"
+      ],
+      "tests": [
+        "src/components/admin/__tests__/AdminPriorityQueue.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/page.tsx:89"
+      ]
+    },
+    {
+      "route": "/admin/analytics",
+      "pageFile": "src/app/admin/analytics/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/admin/analytics/page.tsx:9"
+      ]
+    },
+    {
+      "route": "/admin/applications",
+      "pageFile": "src/app/admin/applications/page.tsx",
+      "clientLeaves": [
+        "AdminCandidateDrawer",
+        "auth-provider",
+        "toast-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/AdminCandidateDrawer.tsx",
+        "src/lib/auth-provider.tsx",
+        "src/lib/toast-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx",
+        "src/lib/__tests__/toast-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/applications/page.tsx:61"
+      ]
+    },
+    {
+      "route": "/admin/articles",
+      "pageFile": "src/app/admin/articles/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/articles/page.tsx:18"
+      ]
+    },
+    {
+      "route": "/admin/audit",
+      "pageFile": "src/app/admin/audit/page.tsx",
+      "clientLeaves": [
+        "AuditExportButton"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/AuditExportButton.tsx"
+      ],
+      "tests": [
+        "src/components/admin/__tests__/AuditExportButton.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/audit/page.tsx:52"
+      ]
+    },
+    {
+      "route": "/admin/community",
+      "pageFile": "src/app/admin/community/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/admin/community/page.tsx:3"
+      ]
+    },
+    {
+      "route": "/admin/community/moderation",
+      "pageFile": "src/app/admin/community/moderation/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/community/moderation/page.tsx:15"
+      ]
+    },
+    {
+      "route": "/admin/employers",
+      "pageFile": "src/app/admin/employers/page.tsx",
+      "clientLeaves": [
+        "EmployerFormModal",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/EmployerFormModal.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/employers/page.tsx:47"
+      ]
+    },
+    {
+      "route": "/admin/employers/[id]",
+      "pageFile": "src/app/admin/employers/[id]/page.tsx",
+      "clientLeaves": [
+        "EmployerFormModal",
+        "VerificationChecklist",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/EmployerFormModal.tsx",
+        "src/components/admin/VerificationChecklist.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/employers/[id]/page.tsx:28"
+      ]
+    },
+    {
+      "route": "/admin/inquiries",
+      "pageFile": "src/app/admin/inquiries/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/admin/inquiries/page.tsx:40"
+      ]
+    },
+    {
+      "route": "/admin/jobs",
+      "pageFile": "src/app/admin/jobs/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/jobs/page.tsx:52"
+      ]
+    },
+    {
+      "route": "/admin/jobs/[id]",
+      "pageFile": "src/app/admin/jobs/[id]/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/admin/jobs/[id]/page.tsx:3"
+      ]
+    },
+    {
+      "route": "/admin/jobs/[id]/edit",
+      "pageFile": "src/app/admin/jobs/[id]/edit/page.tsx",
+      "clientLeaves": [
+        "JobComposerForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/JobComposerForm.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/admin/jobs/[id]/edit/page.tsx:11"
+      ]
+    },
+    {
+      "route": "/admin/jobs/new",
+      "pageFile": "src/app/admin/jobs/new/page.tsx",
+      "clientLeaves": [
+        "JobComposerForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/JobComposerForm.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/admin/jobs/new/page.tsx:38"
+      ]
+    },
+    {
+      "route": "/admin/users",
+      "pageFile": "src/app/admin/users/page.tsx",
+      "clientLeaves": [
+        "UserRoleModal",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/admin/UserRoleModal.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/admin/users/page.tsx:42"
+      ]
+    },
+    {
+      "route": "/blog",
+      "pageFile": "src/app/(site)/blog/page.tsx",
+      "clientLeaves": [
+        "BlogExplorer"
+      ],
+      "clientLeafFiles": [
+        "src/components/blog/BlogExplorer.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/blog/page.tsx:22"
+      ]
+    },
+    {
+      "route": "/blog/[slug]",
+      "pageFile": "src/app/(site)/blog/[slug]/page.tsx",
+      "clientLeaves": [
+        "ArticleShareButtons"
+      ],
+      "clientLeafFiles": [
+        "src/components/blog/ArticleShareButtons.tsx"
+      ],
+      "tests": [
+        "src/components/blog/__tests__/ArticleShareButtons.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/blog/[slug]/page.tsx:49"
+      ]
+    },
+    {
+      "route": "/community",
+      "pageFile": "src/app/(site)/community/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/community/page.tsx:78"
+      ]
+    },
+    {
+      "route": "/community/events",
+      "pageFile": "src/app/(site)/community/events/page.tsx",
+      "clientLeaves": [
+        "EventCalendarView",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/community/EventCalendarView.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/components/community/__tests__/EventCalendarView.test.tsx",
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/events/page.tsx:29"
+      ]
+    },
+    {
+      "route": "/community/events/[slug]",
+      "pageFile": "src/app/(site)/community/events/[slug]/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/events/[slug]/page.tsx:26"
+      ]
+    },
+    {
+      "route": "/community/forum",
+      "pageFile": "src/app/(site)/community/forum/page.tsx",
+      "clientLeaves": [
+        "CreateThreadModal",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/community/CreateThreadModal.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/forum/page.tsx:288"
+      ]
+    },
+    {
+      "route": "/community/forum/thread",
+      "pageFile": "src/app/(site)/community/forum/thread/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/community/forum/thread/page.tsx:3"
+      ]
+    },
+    {
+      "route": "/community/forum/thread/[slug]",
+      "pageFile": "src/app/(site)/community/forum/thread/[slug]/page.tsx",
+      "clientLeaves": [
+        "ThreadQuoteReply",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/community/ThreadQuoteReply.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/forum/thread/[slug]/page.tsx:39"
+      ]
+    },
+    {
+      "route": "/community/members",
+      "pageFile": "src/app/(site)/community/members/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/members/page.tsx:402"
+      ]
+    },
+    {
+      "route": "/community/members/[id]",
+      "pageFile": "src/app/(site)/community/members/[id]/page.tsx",
+      "clientLeaves": [
+        "MentorshipRequestModal",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/community/MentorshipRequestModal.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/members/[id]/page.tsx:40"
+      ]
+    },
+    {
+      "route": "/community/mentorship",
+      "pageFile": "src/app/(site)/community/mentorship/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/mentorship/page.tsx:87"
+      ]
+    },
+    {
+      "route": "/community/sponsorships",
+      "pageFile": "src/app/(site)/community/sponsorships/page.tsx",
+      "clientLeaves": [
+        "SponsorshipInquiryDrawer"
+      ],
+      "clientLeafFiles": [
+        "src/components/community/SponsorshipInquiryDrawer.tsx"
+      ],
+      "tests": [
+        "src/components/community/__tests__/SponsorshipInquiryDrawer.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/community/sponsorships/page.tsx:381"
+      ]
+    },
+    {
+      "route": "/contact",
+      "pageFile": "src/app/(site)/contact/page.tsx",
+      "clientLeaves": [
+        "ContactForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/contact/ContactForm.tsx"
+      ],
+      "tests": [
+        "src/components/contact/__tests__/ContactForm.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/contact/page.tsx:12"
+      ]
+    },
+    {
+      "route": "/dashboard",
+      "pageFile": "src/app/dashboard/page.tsx",
+      "clientLeaves": [
+        "ProfileCompletenessCard",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/dashboard/ProfileCompletenessCard.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/components/dashboard/__tests__/ProfileCompletenessCard.test.tsx",
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/dashboard/page.tsx:43"
+      ]
+    },
+    {
+      "route": "/dashboard/alerts",
+      "pageFile": "src/app/dashboard/alerts/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/dashboard/alerts/page.tsx:35"
+      ]
+    },
+    {
+      "route": "/dashboard/applications",
+      "pageFile": "src/app/dashboard/applications/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/dashboard/applications/page.tsx:50"
+      ]
+    },
+    {
+      "route": "/dashboard/mentorship",
+      "pageFile": "src/app/dashboard/mentorship/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/dashboard/mentorship/page.tsx:113"
+      ]
+    },
+    {
+      "route": "/dashboard/notifications",
+      "pageFile": "src/app/dashboard/notifications/page.tsx",
+      "clientLeaves": [
+        "NotificationCenter"
+      ],
+      "clientLeafFiles": [
+        "src/components/notifications/NotificationCenter.tsx"
+      ],
+      "tests": [
+        "src/components/notifications/__tests__/NotificationCenter.test.tsx"
+      ],
+      "anchors": [
+        "src/app/dashboard/notifications/page.tsx:10"
+      ]
+    },
+    {
+      "route": "/dashboard/profile",
+      "pageFile": "src/app/dashboard/profile/page.tsx",
+      "clientLeaves": [
+        "PortfolioSection",
+        "ProfileCompletenessCard",
+        "PushNotificationToggle",
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/dashboard/ProfileCompletenessCard.tsx",
+        "src/components/dashboard/PushNotificationToggle.tsx",
+        "src/components/portfolio/PortfolioSection.tsx",
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/components/dashboard/__tests__/ProfileCompletenessCard.test.tsx",
+        "src/components/dashboard/__tests__/PushNotificationToggle.test.tsx",
+        "src/components/portfolio/__tests__/PortfolioSection.test.tsx",
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/dashboard/profile/page.tsx:20"
+      ]
+    },
+    {
+      "route": "/dashboard/profile/resume",
+      "pageFile": "src/app/dashboard/profile/resume/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/dashboard/profile/resume/page.tsx:37"
+      ]
+    },
+    {
+      "route": "/dashboard/saved-jobs",
+      "pageFile": "src/app/dashboard/saved-jobs/page.tsx",
+      "clientLeaves": [
+        "QuickApplyModal"
+      ],
+      "clientLeafFiles": [
+        "src/components/dashboard/QuickApplyModal.tsx"
+      ],
+      "tests": [
+        "src/components/dashboard/__tests__/QuickApplyModal.test.tsx"
+      ],
+      "anchors": [
+        "src/app/dashboard/saved-jobs/page.tsx:34"
+      ]
+    },
+    {
+      "route": "/employer-portal",
+      "pageFile": "src/app/(site)/employer-portal/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/employer-portal/page.tsx:3"
+      ]
+    },
+    {
+      "route": "/employer-portal/analytics",
+      "pageFile": "src/app/(site)/employer-portal/analytics/page.tsx",
+      "clientLeaves": [
+        "auth-provider"
+      ],
+      "clientLeafFiles": [
+        "src/lib/auth-provider.tsx"
+      ],
+      "tests": [
+        "src/lib/__tests__/auth-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/employer-portal/analytics/page.tsx:12"
+      ]
+    },
+    {
+      "route": "/employer-portal/candidates",
+      "pageFile": "src/app/(site)/employer-portal/candidates/page.tsx",
+      "clientLeaves": [
+        "CandidateScorecardDrawer",
+        "ScheduleInterviewModal",
+        "auth-provider",
+        "toast-provider"
+      ],
+      "clientLeafFiles": [
+        "src/components/employers/CandidateScorecardDrawer.tsx",
+        "src/components/employers/ScheduleInterviewModal.tsx",
+        "src/lib/auth-provider.tsx",
+        "src/lib/toast-provider.tsx"
+      ],
+      "tests": [
+        "src/components/employers/__tests__/CandidateScorecardDrawer.test.tsx",
+        "src/lib/__tests__/auth-provider.test.tsx",
+        "src/lib/__tests__/toast-provider.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/employer-portal/candidates/page.tsx:53"
+      ]
+    },
+    {
+      "route": "/employers",
+      "pageFile": "src/app/(site)/employers/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/employers/page.tsx:137"
+      ]
+    },
+    {
+      "route": "/employers/contact",
+      "pageFile": "src/app/(site)/employers/contact/page.tsx",
+      "clientLeaves": [
+        "EmployerInquiryForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/employers/EmployerInquiryForm.tsx"
+      ],
+      "tests": [
+        "src/components/employers/__tests__/EmployerInquiryForm.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/employers/contact/page.tsx:12"
+      ]
+    },
+    {
+      "route": "/forgot-password",
+      "pageFile": "src/app/(auth)/forgot-password/page.tsx",
+      "clientLeaves": [
+        "ForgotPasswordForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/auth/ForgotPasswordForm.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/(auth)/forgot-password/page.tsx:9"
+      ]
+    },
+    {
+      "route": "/jobs",
+      "pageFile": "src/app/(site)/jobs/page.tsx",
+      "clientLeaves": [
+        "JobFilters"
+      ],
+      "clientLeafFiles": [
+        "src/components/jobs/JobFilters.tsx"
+      ],
+      "tests": [
+        "src/components/jobs/__tests__/JobFilters.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/jobs/page.tsx:38"
+      ]
+    },
+    {
+      "route": "/jobs/[slug]",
+      "pageFile": "src/app/(site)/jobs/[slug]/page.tsx",
+      "clientLeaves": [
+        "ApplyForm",
+        "SaveJobButton"
+      ],
+      "clientLeafFiles": [
+        "src/components/jobs/ApplyForm.tsx",
+        "src/components/jobs/SaveJobButton.tsx"
+      ],
+      "tests": [
+        "src/components/jobs/__tests__/ApplyForm.test.tsx",
+        "src/components/jobs/__tests__/SaveJobButton.test.tsx"
+      ],
+      "anchors": [
+        "src/app/(site)/jobs/[slug]/page.tsx:98"
+      ]
+    },
+    {
+      "route": "/login",
+      "pageFile": "src/app/(auth)/login/page.tsx",
+      "clientLeaves": [
+        "LoginForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/auth/LoginForm.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/(auth)/login/page.tsx:13"
+      ]
+    },
+    {
+      "route": "/offline",
+      "pageFile": "src/app/offline/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/offline/page.tsx:5"
+      ]
+    },
+    {
+      "route": "/privacy",
+      "pageFile": "src/app/(site)/privacy/page.tsx",
+      "clientLeaves": [
+        "OpenCookieSettingsButton"
+      ],
+      "clientLeafFiles": [
+        "src/components/privacy/OpenCookieSettingsButton.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/privacy/page.tsx:21"
+      ]
+    },
+    {
+      "route": "/reset-password",
+      "pageFile": "src/app/(auth)/reset-password/page.tsx",
+      "clientLeaves": [
+        "ResetPasswordForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/auth/ResetPasswordForm.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/(auth)/reset-password/page.tsx:13"
+      ]
+    },
+    {
+      "route": "/signup",
+      "pageFile": "src/app/(auth)/signup/page.tsx",
+      "clientLeaves": [
+        "SignupForm"
+      ],
+      "clientLeafFiles": [
+        "src/components/auth/SignupForm.tsx"
+      ],
+      "tests": [],
+      "anchors": [
+        "src/app/(auth)/signup/page.tsx:13"
+      ]
+    },
+    {
+      "route": "/talent",
+      "pageFile": "src/app/(site)/talent/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/talent/page.tsx:3"
+      ]
+    },
+    {
+      "route": "/talent/[username]",
+      "pageFile": "src/app/(site)/talent/[username]/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/talent/[username]/page.tsx:66"
+      ]
+    },
+    {
+      "route": "/terms",
+      "pageFile": "src/app/(site)/terms/page.tsx",
+      "clientLeaves": [],
+      "clientLeafFiles": [],
+      "tests": [],
+      "anchors": [
+        "src/app/(site)/terms/page.tsx:20"
+      ]
+    }
+  ],
+  "rules": [
+    "Landmarks: header, nav, main#main-content, footer",
+    "One h1 per page; logical h2/h3 order",
+    "Interactive targets >= 44px (min-h-11); shared focus-ring utility",
+    "Reduced motion: useReducedMotion() in client wrappers + prefers-reduced-motion CSS",
+    "Semantic tokens over raw hex; animate transform/opacity only",
+    "No 'use client' in app/**/page.tsx; push interactivity to leaves"
+  ],
+  "gotchas": []
+}

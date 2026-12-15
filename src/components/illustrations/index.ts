@@ -1,0 +1,5 @@
+export { HeroGatewayIllustration } from './HeroGatewayIllustration'
+export { VerificationArtisanIllustration } from './VerificationArtisanIllustration'
+export { SignalDossierIllustration } from './SignalDossierIllustration'
+export { MentorshipSalonIllustration } from './MentorshipSalonIllustration'
+export { GreenhouseObservatoryIllustration } from './GreenhouseObservatoryIllustration'

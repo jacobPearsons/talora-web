@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import "@talora/tokens/tokens.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --color-canvas: var(--talora-canvas);
+  --color-surface-1: var(--talora-surface-1);
+  --color-surface-2: var(--talora-surface-2);
+  --color-surface-3: var(--talora-surface-3);
+  --color-ink: var(--talora-ink);
+  --color-ink-muted: var(--talora-ink-muted);
+  --color-ink-subtle: var(--talora-ink-subtle);
+  --color-accent: var(--talora-accent);
+  --color-accent-strong: var(--talora-accent-strong);
+  --color-accent-strong-hover: var(--talora-accent-strong-hover);
+  --color-gold: var(--talora-gold);
+  --color-trust: var(--talora-trust);
+  --color-error: var(--talora-error);
+  --color-warning: var(--talora-warning);
+  --color-hairline: var(--talora-hairline);
+  --color-scrim: var(--talora-scrim);
+  --shadow-short: var(--talora-shadow-short);
+  --shadow-lifted: var(--talora-shadow-lifted);
+  --shadow-overlay: var(--talora-shadow-overlay);
+  --ease-standard: var(--talora-ease-standard);
+  --ease-emphasized: var(--talora-ease-emphasized);
+  --ease-out: var(--talora-ease-out);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-pill: 9999px;
+  --container-reading: 68ch;
+  --container-wide: 90rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    overflow-x: clip;
+    text-wrap: pretty;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--talora-accent-strong);
+    outline-offset: 2px;
+    scroll-margin-block: 5.5rem;
+  }
+
+  ::selection {
+    background: var(--talora-accent);
+    color: var(--talora-ink);
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    [data-material] {
+      background: var(--talora-surface-1) !important;
+      backdrop-filter: none !important;
+    }
+  }
+
+  @media (prefers-contrast: more) {
+    :root {
+      --talora-hairline: #8c8478;
+    }
+
+    [data-theme="dark"] {
+      --talora-hairline: #7e776d;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
